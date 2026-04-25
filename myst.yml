@@ -1,5 +1,6 @@
 version: 1
 project:
+  id: 726f5745-8b8b-4d5a-9023-f3521c828aa5
   title: ScienceUX
   description: ''
   toc:
@@ -28,3 +29,14 @@ site:
   title: ScienceUX
   domains:
     - betterscience-landing.curve.space
+  nav:
+    - title: Research
+      url: /articles
+    - title: Free Resources
+      url: /free-resources
+    - title: Mission
+      url: /mission
+    - title: Community
+      url: https://www.reddit.com/r/ScienceUX/
+    - title: Submit Research
+      url: /submission-guidelines
